@@ -126,6 +126,7 @@ class _WaiterProfileScreenState extends State<WaiterProfileTab> {
                         decoration: BoxDecoration(
                           color: _primary.withOpacity(0.06),
                           borderRadius: BorderRadius.circular(10),
+                          // ignore: deprecated_member_use
                           border: Border.all(color: _primary.withOpacity(0.15)),
                         ),
                         child: Text(
@@ -217,6 +218,7 @@ class _WaiterProfileScreenState extends State<WaiterProfileTab> {
             children: [
               Container(
                 decoration: BoxDecoration(
+                  // ignore: deprecated_member_use
                   color: _primary.withOpacity(0.08),
                   borderRadius: BorderRadius.circular(10),
                 ),
